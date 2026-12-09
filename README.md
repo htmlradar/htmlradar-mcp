@@ -74,9 +74,9 @@ Then log in to HTMLRadar from Cursor's MCP settings. From the command line, `cur
 
 The server is listed in the MCP Registry as `com.htmlradar/share`; [`server.json`](./server.json) here is its description.
 
-## The 16 tools
+## The 19 tools
 
-Every tool is visible to every connection. A read-only connection can use the reading tools; the others need read-and-publish.
+Every tool is visible to every connection, except the three comment tools, which appear only where comments are available. A read-only connection can use the reading tools; the nine that change something need read-and-publish.
 
 | Tool | What it does | Changes anything |
 | --- | --- | --- |
@@ -94,10 +94,27 @@ Every tool is visible to every connection. A read-only connection can use the re
 | `list_attachments` | Lists the files attached to a document. | No |
 | `add_attachment` | Attaches a file for readers to download beside the page. | Yes |
 | `remove_attachment` | Removes an attached file. | Yes, ask first |
+| `get_comments` | Reads the comment conversations on your pages, with the ids `reply_to_comment` takes. | No |
+| `reply_to_comment` | Posts a reply to a reader's comment under your name, after you have agreed to its exact words. The reader is told about it as for a reply typed on the website. | Yes, ask first |
+| `take_back_comment_reply` | Takes back a reply that `reply_to_comment` posted. | Yes, ask first |
 | `whoami` | Shows which account the connection belongs to, its plan and how many free tracked links are used. | No |
 | `get_page_guidelines` | Returns HTMLRadar's guidelines for pages that read well on phones and give accurate section reading. | No |
 
-"Ask first" marks the tools that change what someone who already holds a link sees. The `share-html` skill in the plugin tells your agent to name the recipient and the document and get a yes before using them.
+"Ask first" marks the tools that change what someone who already holds a link sees, or that speak under your name. The `share-html` skill in the plugin tells your agent to name the recipient and the document and get a yes before using them.
+
+The nine tools marked "Yes" publish a page, make another link, replace a page's contents, change who can open a link, switch a link off, attach or remove a file, or reply to a reader.
+
+Each acts only when you ask for it, and a read-only sign-in refuses all nine. No tool deletes a page or a link; that can be done only on the website. No tool takes a payment or changes your plan. [`plugins/htmlradar/README.md`](plugins/htmlradar/README.md) describes each one.
+
+## Readers are told
+
+The people recorded are the readers of a page you publish. Readers are shown a link to HTMLRadar's [reader terms](https://htmlradar.com/terms/readers).
+
+The terms say what is recorded, and that the sender can see it: the address given, when the page was opened and for how long, which sections were read, how far the reader scrolled, their device type and roughly where they are.
+
+On a link with an e-mail, code or password step, the line under the field reads “By continuing you accept HTMLRadar’s reader terms.” On a link with no such step, the terms are linked on the last line of the page.
+
+On a link sent from a paid plan the link is labelled “Reader terms”, with no HTMLRadar name. The plugin's README quotes the terms in full.
 
 ## Plans
 

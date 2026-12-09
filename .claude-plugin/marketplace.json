@@ -12,7 +12,7 @@
     {
       "name": "htmlradar",
       "source": "./plugins/htmlradar",
-      "description": "Publish the HTML you just generated as a tracked link, then ask who read it and which sections they spent time on."
+      "description": "Publish the HTML you just generated as a tracked link, then ask who read it and which sections they spent time on. The tools can publish, replace and switch off pages, change who can open a link, and reply to comments, each only when you ask. Readers are told what is recorded in HTMLRadar’s reader terms."
     }
   ]
 }
