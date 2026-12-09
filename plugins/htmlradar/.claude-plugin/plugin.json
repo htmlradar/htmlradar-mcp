@@ -2,7 +2,7 @@
   "name": "htmlradar",
   "displayName": "HTMLRadar",
   "version": "0.2.1",
-  "description": "Publish the HTML you just generated as a tracked link, then ask who read it and which sections they spent time on. The tools can publish, replace and switch off pages, change who can open a link, and reply to comments, each only when you ask. Readers are told what is recorded in HTMLRadar’s reader terms.",
+  "description": "Publish the HTML you just generated as a tracked link, then ask who read it and which sections they spent time on. The tools can publish, replace and switch off pages, change who can open a link, and reply to comments. The agent is told to use these only when you ask; a read-only sign-in refuses them. HTMLRadar’s reader terms, linked on every page a reader opens, say what is recorded and that the sender sees it.",
   "author": {
     "name": "HTMLRadar",
     "email": "hello@htmlradar.com",

@@ -37,23 +37,27 @@ The other nine publish, replace, switch off, change who can open a link, attach 
 
 - `remove_attachment` removes an attached file. Downloads stop at once, and HTMLRadar cannot restore the file.
 
-- `reply_to_comment` posts a reply to a reader's comment under your name. The reader is told about it as for a reply typed on the website. It is used only after you have seen the exact words and agreed to them in the chat.
+- `reply_to_comment` posts a reply to a reader's comment under your name. The reader who started the conversation is told by e-mail, where HTMLRadar has an address for them. It is used only after you have seen the exact words and agreed to them in the chat.
 
 - `take_back_comment_reply` takes back a reply that `reply_to_comment` posted.
 
-Each of the nine acts only when you ask for it. The tool descriptions and the `share-html` skill tell your agent so.
+These tools make HTMLRadar send a message to a reader: `reply_to_comment` (by e-mail, to the reader who started the conversation, where HTMLRadar has an address for them). No other tool sends a message to a reader. A reader who asks for the one-time code at an e-mail check gets it when they ask.
 
-The skill also tells it to name the recipient and the page, and to wait for your yes, before it replaces a page, changes a link's settings, switches a link off or removes a file. If you choose **Read-only** at sign-in, the server refuses all nine.
+Your agent is told, in each tool's description and in the skill, to use these nine only when you ask. The hard limit is yours: choose **Read-only** at sign-in and the server refuses all nine.
 
-No tool deletes a page or a link; that can be done only on the website. No tool takes a payment or changes your plan. The tools read no file on your computer: a page reaches HTMLRadar only as markup your agent passes in the chat.
+The skill also tells it to name the recipient and the page, and to wait for your yes, before it replaces a page, changes a link's settings, switches a link off, removes a file or takes back a reply.
+
+Two tools delete. `remove_attachment` deletes an attached file for good, and `take_back_comment_reply` removes a reply you posted. No tool deletes a page or a link; that can be done only on the website.
+
+No tool takes a payment or changes your plan. The tools read no file on your computer: a page reaches HTMLRadar only as markup your agent passes in the chat.
 
 ## Readers are told
 
-The people recorded are the readers of a page you publish. The plugin itself records nothing.
+When someone opens a link you publish, HTMLRadar records how they read it, and you see that record through `get_share_activity` and `get_reading_records`. The plugin adds no recording of its own.
 
 Readers are shown a link to HTMLRadar's [reader terms](https://htmlradar.com/terms/readers), which say what is recorded and who sees it:
 
-- On a link with an e-mail, code or password step, the page the reader meets first says under the field: "By continuing you accept HTMLRadar’s reader terms." The words "reader terms" are the link.
+- On a link with an e-mail, code or password step, the page the reader meets first says under the field: "By continuing you accept HTMLRadar’s reader terms." The words "reader terms" are the link. This shows before the page opens. The line links the terms; what is recorded is listed there.
 
 - On a link with no such step, the terms are linked on the last line of the page. A link to them also stays along the edge of the page while the reader reads it.
 
@@ -67,6 +71,6 @@ The terms' section "What is recorded" says:
 
 > We do not record what you type or where your mouse goes. HTMLRadar uses no third-party trackers on the page.
 
-The line at the gate names the terms; the recording itself is described in them. A reader's own choices about recording are on the [privacy page](https://htmlradar.com/privacy).
+A reader's own choices about recording are on the [privacy page](https://htmlradar.com/privacy).
 
 Licence: all rights reserved; see LICENSE.
