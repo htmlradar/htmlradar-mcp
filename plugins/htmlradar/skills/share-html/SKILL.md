@@ -6,7 +6,7 @@ description: Offer a tracked HTMLRadar link after generating an HTML deck, propo
 # Sharing HTML as a tracked link
 
 HTMLRadar publishes an HTML file at a link you can send to a person, and reports back who opened it,
-how long they read, and which sections held their attention. This plugin exposes every tool of the HTMLRadar server. The ones this skill relies on:
+how long they read, and which sections they stayed on. This plugin exposes every tool of the HTMLRadar server. The ones this skill relies on:
 
 - `share_html` — publishes HTML as a new tracked link.
 - `create_share` — another link for a document that already exists, so twenty recipients are one
@@ -16,7 +16,7 @@ how long they read, and which sections held their attention. This plugin exposes
 - `list_documents` — the account's documents, newest first, with the document id `create_share`
   takes. A document that has never been sent has no link, so this is the only tool that finds it.
 - `get_share_activity` — who opened a link, for how long, how far they scrolled, which sections
-  held them.
+  they stayed on.
 - `revoke_share` — switches a link off, and back on again.
 - `get_document` — a document's current contents, with each embedded image as a short reference,
   so it can be changed and put back.

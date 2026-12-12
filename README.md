@@ -74,6 +74,8 @@ Then log in to HTMLRadar from Cursor's MCP settings. From the command line, `cur
 
 The server is listed in the MCP Registry as `com.htmlradar/share`; [`server.json`](./server.json) here is its description.
 
+The connector is also listed on Glama: [glama.ai/mcp/connectors/com.htmlradar/share](https://glama.ai/mcp/connectors/com.htmlradar/share).
+
 ## The 19 tools
 
 Every tool is visible to every connection, except the three comment tools, which appear only where comments are available. A read-only connection can use the reading tools; the nine that change something need read-and-publish.
@@ -84,7 +86,7 @@ Every tool is visible to every connection, except the three comment tools, which
 | `create_share` | Makes another tracked link for a document already on HTMLRadar, so each recipient has their own. | Yes |
 | `list_shares` | Lists your tracked links, newest first, with the ids the other tools take. | No |
 | `list_documents` | Lists your documents, including ones never sent. | No |
-| `get_share_activity` | Reports who opened a link, how long they read, how far they scrolled and which sections held them. | No |
+| `get_share_activity` | Reports who opened a link, how long they read, how far they scrolled and which sections they stayed on. | No |
 | `get_reading_records` | Returns the reading records, one row per section per read, as CSV text. | No |
 | `get_share` | Reads a link's settings: who can open it, the e-mail gate, the end date and the copy lock. | No |
 | `update_share` | Changes those settings on the same link. | Yes, ask first |
